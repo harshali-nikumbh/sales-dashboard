@@ -1,0 +1,54 @@
+
+[
+  {
+    "year": 2022,
+    "monthlySales": [
+      {"month":"Jan","sales":42000},
+      {"month":"Feb","sales":38000},
+      {"month":"Mar","sales":51000},
+      {"month":"Apr","sales":47000},
+      {"month":"May","sales":55000},
+      {"month":"Jun","sales":61000},
+      {"month":"Jul","sales":58000},
+      {"month":"Aug","sales":64000},
+      {"month":"Sep","sales":59000},
+      {"month":"Oct","sales":72000},
+      {"month":"Nov","sales":68000},
+      {"month":"Dec","sales":85000}
+    ]
+  },
+  {
+    "year": 2023,
+    "monthlySales": [
+      {"month":"Jan","sales":52000},
+      {"month":"Feb","sales":49000},
+      {"month":"Mar","sales":61000},
+      {"month":"Apr","sales":58000},
+      {"month":"May","sales":68000},
+      {"month":"Jun","sales":75000},
+      {"month":"Jul","sales":71000},
+      {"month":"Aug","sales":79000},
+      {"month":"Sep","sales":74000},
+      {"month":"Oct","sales":88000},
+      {"month":"Nov","sales":92000},
+      {"month":"Dec","sales":105000}
+    ]
+  },
+  {
+    "year": 2024,
+    "monthlySales": [
+      {"month":"Jan","sales":68000},
+      {"month":"Feb","sales":72000},
+      {"month":"Mar","sales":79000},
+      {"month":"Apr","sales":75000},
+      {"month":"May","sales":85000},
+      {"month":"Jun","sales":91000},
+      {"month":"Jul","sales":89000},
+      {"month":"Aug","sales":98000},
+      {"month":"Sep","sales":94000},
+      {"month":"Oct","sales":110000},
+      {"month":"Nov","sales":118000},
+      {"month":"Dec","sales":130000}
+    ]
+  }
+]

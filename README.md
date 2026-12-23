@@ -1,36 +1,106 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+# Sales Analytics Dashboard
 
-First, run the development server:
+A responsive sales analytics dashboard built using Next.js 15, TypeScript, Tailwind CSS and Recharts.
+
+## Features
+
+- Annual sales data for 2022, 2023 and 2024.
+- Interactive year selector.
+- Bar, Line and Pie chart visualizations.
+- Custom sales threshold filter.
+- REST API integration using Next.js API Routes.
+- Responsive UI.
+- Atomic Design component architecture.
+
+## Tech Stack
+
+- Next.js 15
+- React
+- TypeScript
+- Tailwind CSS
+- Recharts
+- Lucide React
+
+## Project Structure
+
+```text
+src/
+├── app/
+│   ├── api/sales/route.ts
+│   ├── dashboard/page.tsx
+│   ├── layout.tsx
+│   └── globals.css
+├── components/
+│   ├── atoms/
+│   ├── molecules/
+│   ├── organisms/
+│   └── templates/
+├── lib/
+└── types/
+```
+
+## Data Source
+
+The initial application uses synthetic sample sales data.
+
+Kaggle dataset reference:
+https://www.kaggle.com/datasets/beatafaron/fmcg-daily-sales-data-to-2022-2024
+
+The sample JSON can be replaced with aggregated records
+from the original Kaggle CSV.
+
+## Installation
+
+1. Clone the repository.
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+2. Open the project.
+
+```bash
+cd sales-dashboard
+```
+
+3. Install dependencies.
+
+```bash
+npm install
+```
+
+4. Start the development server.
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+5. Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+http://localhost:3000/dashboard
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## API Endpoint
 
-## Learn More
+GET /api/sales
 
-To learn more about Next.js, take a look at the following resources:
+Returns annual sales data in JSON format.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Atomic Design
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Atoms: Button, Card, NumberInput
+- Molecules: YearSelector, ThresholdFilter, ChartTypeSwitcher
+- Organisms: SalesChart
+- Templates: DashboardTemplate
 
-## Deploy on Vercel
+## Future Enhancements
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Connect a live sales database.
+- Add date-range filters.
+- Add CSV export functionality.
+- Add authentication.
+- Add sales forecasting.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Author
+
+Harshali Sanjay Nikumbh
